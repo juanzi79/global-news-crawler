@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "news": [
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "link": "https://tornikeo.com/avoiding-embarrassment/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Future of Software Is Open Source",
+      "link": "https://bexx.io/post/future-of-software-is-open-source/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/thesysdev/openui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/andrewyng/openworker",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": "0",
+      "link": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/ravindu644/Droidspaces-OSS",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/cursor/plugins",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "description": "N/A",
+      "language": "N/A",
+      "stars": "0",
+      "link": "https://github.com/TauricResearch/TradingAgents",
+      "source": "GitHub Trending"
+    }
+  ]
+}
