@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-05",
+  "news": [
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "OpenAI&#x27;s matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The Demise of Deno",
+      "link": "https://kitsonkelly.com/posts/demise-of-deno",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Rare books destroyed in truck crash, upending Oakland man&#x27;s future",
+      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/thesysdev/openui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/andrewyng/openworker",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": "0",
+      "link": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/ravindu644/Droidspaces-OSS",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/cursor/plugins",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "description": "N/A",
+      "language": "N/A",
+      "stars": "0",
+      "link": "https://github.com/TauricResearch/TradingAgents",
+      "source": "GitHub Trending"
+    }
+  ]
+}
