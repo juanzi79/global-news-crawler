@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-08",
+  "news": [
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "link": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was &#x27;necessary&#x27; and done &#x27;intentionally&#x27;",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom&#x27;s custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: Is AI &quot;Skill&quot; Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "link": "https://est900.com/writeup",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "link": "https://defyallchallenges.com/",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/RinDig/icm-architect",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/Niko1221/Strata",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/thesysdev/openui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/jesdga95/basalt",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/jundot/omlx",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by <a href=\"https://github.com/vinta/awesome-python\" class=\"Link--inTextBlock\">https://github.com/vinta/awesome-python</a>",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/flectar/mail",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/avelino/awesome-go",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/tt-a1i/archify",
+      "source": "GitHub Trending"
+    }
+  ]
+}
