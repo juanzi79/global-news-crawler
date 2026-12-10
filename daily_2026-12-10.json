@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-10",
+  "news": [
+    {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "link": "https://maccus.fr/en/theta-danish-social-network/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Cloudflare&#x27;s forced withdrawal of 1.1.1.1 from Belgium",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "link": "https://github.com/tiann/iDroid",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The internet needs new locks. Don&#x27;t let NSA pick them",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Stolen ebike recovery, the FLIT way",
+      "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Meta&#x27;s Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "link": "https://github.com/facebookresearch/universal-brain",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Why Postgres synchronous replication doesn&#x27;t have to cost 3x",
+      "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "link": "https://olo-desktop.com/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "link": "https://toaster.locust.lol",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "link": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/forcedotcom/sf-skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/hindsightai/hindsight",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars": "0",
+      "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/zed-industries/gpui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/koala73/worldmonitor",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": "0",
+      "link": "https://github.com/elastic/elasticsearch",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "GitHub Trending"
+    }
+  ]
+}
