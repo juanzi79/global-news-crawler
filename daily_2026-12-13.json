@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-13",
+  "news": [
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "I found re-used images in Alzheimer&#x27;s papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "link": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Oxford Handbooks",
+      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "link": "https://pet-the-cat.pages.dev/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "RScode: A VSCode Clone in Rust",
+      "link": "https://github.com/rokartur/rscode",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The CertiRocq Verified Compiler",
+      "link": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "link": "https://github.com/McFredward/TableTop-Beamer",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/zed-industries/gpui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "Lua",
+      "stars": "0",
+      "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/koala73/worldmonitor",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "CopilotKit/OpenBot",
+      "description": "The agent that grows with you",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/CopilotKit/OpenBot",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "weave-os/router",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/weave-os/router",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "description": "N/A",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "source": "GitHub Trending"
+    }
+  ]
+}
