@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-15",
+  "news": [
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Amazon is stealing your voice",
+      "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "link": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://news.ycombinator.com/item?id=50906074",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "This Weight Does Not Spark Joy",
+      "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Polish Diacritics: How To?",
+      "link": "https://www.twardoch.com/download/polishhowto/index.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "link": "https://github.com/tenderlove/zruby",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "link": "https://arxiv.org/abs/2612.19018",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Skydive",
+      "link": "https://openai.com/index/meet-skydive/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "&quot;Christmascene&quot;: A Christmas tree illuminated by quantum physics",
+      "link": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/horizon-rust/horizon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/openai/plugins",
+      "source": "GitHub Trending"
+    }
+  ]
+}
