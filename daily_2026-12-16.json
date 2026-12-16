@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-16",
+  "news": [
+    {
+      "title": "Fiat EV for €9990",
+      "link": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "link": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Myths of Maths: The Golden Ratio",
+      "link": "https://plus.maths.org/myths-maths-golden-ratio",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1&#x2F;2] Time",
+      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "New Number Theory Results",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Leaving Their Markt: Hamburg&#x27;s Old Markets",
+      "link": "https://alsterrunde.com/leaving-their-markt-hamburgs-old-markets/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Al Leong, &#x27;Most Killed Man in Hollywood,&#x27; Dies at 74",
+      "link": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/horizon-rust/horizon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/openai/plugins",
+      "source": "GitHub Trending"
+    }
+  ]
+}
