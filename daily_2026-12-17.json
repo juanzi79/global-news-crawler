@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-17",
+  "news": [
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The end of Anna&#x27;s Archive",
+      "link": "https://annas-archive.gl/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#x27;MD5&#x27;",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tapping Don&#x27;t Allow did not stop an app from accessing camera in iOS",
+      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "link": "https://www.php.net/archive/2026.php",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Show HN: I&#x27;m 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
+      "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/openai/plugins",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": "0",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": "0",
+      "link": "https://github.com/Zaneris/passenger",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/horizon-rust/horizon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/vllm-project/vllm-ascend",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/aquasecurity/trivy",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "gofiber/fiber",
+      "description": "N/A",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/gofiber/fiber",
+      "source": "GitHub Trending"
+    }
+  ]
+}
