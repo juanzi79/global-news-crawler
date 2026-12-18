@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-18",
+  "news": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Bill C-22&#x27;s passage is a generational mistake",
+      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Keycloak authentication bypass&#x2F;account takeover vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Gmail &quot;Send as&quot; for third-party accounts is staying",
+      "link": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Internet Friends",
+      "link": "https://xkcd.com/3338/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Google Search now forcing login after 30 results",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "link": "https://github.com/FedNazar/KittenRed",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "UK House of Lords to be scrapped in Burnham&#x27;s 10-year plan",
+      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/openai/plugins",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": "0",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/gofiber/fiber",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/commaai/openpilot",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/aquasecurity/trivy",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": "0",
+      "link": "https://github.com/Zaneris/passenger",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending"
+    }
+  ]
+}
