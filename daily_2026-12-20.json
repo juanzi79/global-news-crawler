@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-20",
+  "news": [
+    {
+      "title": "Don&#x27;t pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "What code looks like when you&#x27;re blind",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Woman experienced &#x27;hibernation-like&#x27; state in winter for more than 30 years",
+      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "link": "https://github.com/marcoarment/flame",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "OpenAI&#x27;s proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/google/GNM",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/commaai/openpilot",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/fastrepl/anarlog",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": "0",
+      "link": "https://github.com/antirez/ds4",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "stars": "0",
+      "link": "https://github.com/seemoo-lab/openhaystack",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/immich-app/immich",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "source": "GitHub Trending"
+    }
+  ]
+}
