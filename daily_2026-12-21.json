@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-21",
+  "news": [
+    {
+      "title": "Goodbye, Anthropic",
+      "link": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Anthropic&#x27;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "I got a live feed of everyone&#x27;s Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Japan&#x27;s smartphone act at one year: app fees fall, 4% switched browser or search",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Anthropic&#x27;s developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Undocumented credits Easter egg in Windows NT 4.0&#x27;s AVI driver (mciavi32.dll)",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/google/GNM",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/ag-ui-protocol/ag-ui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/1jehuang/jcode",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": "0",
+      "link": "https://github.com/antirez/ds4",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "google-research/harness2",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/google-research/harness2",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "SnailSploit/Claude-Red",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/SnailSploit/Claude-Red",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/fastrepl/anarlog",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "immich-app/immich",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/immich-app/immich",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/openhackai/OpenHack",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "description": "N/A",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "source": "GitHub Trending"
+    }
+  ]
+}
