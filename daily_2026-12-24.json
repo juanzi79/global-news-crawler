@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-24",
+  "news": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "We are entering the software singularity",
+      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Shellvetica",
+      "link": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can&#x27;t tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/mlflow/mlflow",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/pydantic/pydantic",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "stars": "0",
+      "link": "https://github.com/apache/kafka",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/solidjs/solid",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/sveltejs/svelte",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/golang/go",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/dmlc/xgboost",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/vllm-project/vllm",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/n8n-io/n8n",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "electron/electron",
+      "description": "<img class=\"emoji\" title=\":electron:\" alt=\":electron:\" src=\"https://github.githubassets.com/images/icons/emoji/electron.png\" height=\"20\" width=\"20\" align=\"absmiddle\"> Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/electron/electron",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/eslint/eslint",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/ruvnet/RuView",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/gohugoio/hugo",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/mongodb/mongo",
+      "source": "GitHub Trending"
+    }
+  ]
+}
