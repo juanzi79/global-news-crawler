@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-27",
+  "news": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "link": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "link": "https://ratspace.io/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "link": "https://roughlyhere.com/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "We Built the Saturn V",
+      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "link": "https://github.com/bazelbuild/bazel/issues/32824",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "How BART Works",
+      "link": "https://gaissmai.github.io/bart/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": "0",
+      "link": "https://github.com/google/or-tools",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "anthropics/claude-code-action",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/anthropics/claude-code-action",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/thesysdev/openui",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/alibaba/open-code-review",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/google-gemini/demolab",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "future-agi/future-agi",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/future-agi/future-agi",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "meta/astryx",
+      "description": "收录某些奇怪的视频。",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/meta/astryx",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "RxinnotRstar/Rxinns-video-museum",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "description": "Web UI for the pi coding agent",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "agegr/pi-web",
+      "description": "N/A",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/agegr/pi-web",
+      "source": "GitHub Trending"
+    }
+  ]
+}
