@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-30",
+  "news": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Europe&#x27;s Electricity, Live",
+      "link": "https://380kv.eu/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T&#x2F;s",
+      "link": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "String operations are evil",
+      "link": "https://boppreh.com/strings",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/infiniflow/ragflow",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/pbakaus/impeccable",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/HeyPuter/everything",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending"
+    }
+  ]
+}
