@@ -1,0 +1,185 @@
+{
+  "date": "2027-01-01",
+  "news": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "BeanDeck: A Z80 Cyberdeck",
+      "link": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "What do people do all day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "link": "https://alexalejandre.com/interviews/doug-moen/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Tell HN: Today I have some hope about programming",
+      "link": "https://news.ycombinator.com/item?id=51142125",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/soxoj/maigret",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/bytedance/deer-flow",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "GitHub Trending"
+    }
+  ]
+}
