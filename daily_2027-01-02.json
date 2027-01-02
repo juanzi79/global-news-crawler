@@ -1,0 +1,217 @@
+{
+  "date": "2027-01-02",
+  "news": [
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Turn your Mermaid architecture into claymotion",
+      "link": "https://suvirbhargav.github.io/claymaid/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51144935",
+      "source": "Hacker News",
+      "category": "Tech"
+    }
+  ],
+  "github_projects": [
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "0",
+      "link": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/t8y2/motty",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/AlexsJones/llmfit",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": "0",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/soxoj/maigret",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by <a href=\"https://osv.dev\" class=\"Link--inTextBlock\" rel=\"nofollow\">https://osv.dev</a>",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/google/osv-scanner",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": "0",
+      "link": "https://github.com/LadybirdBrowser/ladybird",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/huggingface/speech-to-speech",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": "0",
+      "link": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars": "0",
+      "link": "https://github.com/NVIDIA/SkillEvaluator",
+      "source": "GitHub Trending"
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars": "0",
+      "link": "https://github.com/DavidHDev/react-bits",
+      "source": "GitHub Trending"
+    }
+  ]
+}
